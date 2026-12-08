@@ -1,6 +1,6 @@
 <!-- <h1-author-title-year> -->
 
-# TODO_BOOK_AUTHOR_NAME_YEAR
+# Niccolò Machiavelli - Der Fürst (2016)
 
 <!-- </h1-author-title-year> -->
 
@@ -8,7 +8,7 @@
 
 <!-- <cover-image> -->
 
-![TODO_BOOK_AUTHOR_NAME_YEAR](TODO_BOOK_COVER_IMAGE_PATH)
+![Niccolò Machiavelli - Der Fürst (2016)](OEBPS/images/157.avif)
 
 <!-- </cover-image> -->
 
@@ -16,7 +16,7 @@
 
 <!-- <store-url> -->
 
-TODO_BOOK_STORE_URL
+https://www.amazon.de/dp/3520235072
 
 <!-- </store-url> -->
 
@@ -26,7 +26,31 @@ TODO_BOOK_STORE_URL
 
 <!-- <description> -->
 
-TODO_BOOK_STORE_DESCRIPTION
+Der Fürst
+
+Trotz aller Verfemungen Machiavellis,
+ist sein Hauptwerk »Il Principe« als politische Bibel der Staatskunst in die Weltliteratur eingegangen.
+
+Es hat bis heute nichts von seiner Aktualität eingebüßt.
+
+Die Übersetzung von Rudolf Zorn vermittelt ein lebendiges Bild vom Geist Machiavellis,
+der jeden Utopismus in der Politik verwirft,
+und sucht das Wesen seiner Sprache so wortgetreu wie möglich wiederzugeben.
+
+Das aktuelle Geleitwort von Herfried Münkler,
+Einleitung, Zeittafel, Anmerkungen und Register,
+sorgen für den notwendigen Hintergrund.
+
+- Autor: Niccolò Machiavelli
+- Übersetzer: Rudolf Zorn
+- Verlag: Alfred Kröner Verlag
+- Veröffentlicht: 2016-09-14
+- Auflage: 7
+- Sprache: Deutsch
+- Seiten: 171
+- ISBN-10: 3520235072
+- ISBN-13: 9783520235077
+- Goodreads: [32060505](https://www.goodreads.com/book/show/32060505)
 
 <!-- </description> -->
 
@@ -52,11 +76,13 @@ TODO_BOOK_TORRENT_MAGNET_LINK
 
 <!-- <mirrors-list> -->
 
-- https://github.com/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://gg6zxtreajiijztyy5g6bt5o6l3qu32nrg7eulyemlhxwwl6enk6ghad.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://git.dkforestseeaaq2dqz2uflmlsybvnq2irzn4ygyvu53oazyorednviid.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://it7otdanqu7ktntxzm427cba6i53w6wlanlh23v5i3siqmos47pzhvyd.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://gdatura24gtdy23lxd7ht3xzx6mi7mdlkabpvuefhrjn4t5jduviw5ad.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
+- https://github.com/milahu/machiavelli-der-fuerst-rudolf-zorn-2016
+- https://codeberg.org/milahu/machiavelli-der-fuerst-rudolf-zorn-2016
+- https://git.disroot.org/milahu/machiavelli-der-fuerst-rudolf-zorn-2016
+- http://gg6zxtreajiijztyy5g6bt5o6l3qu32nrg7eulyemlhxwwl6enk6ghad.onion/milahu/machiavelli-der-fuerst-rudolf-zorn-2016
+- http://git.dkforestseeaaq2dqz2uflmlsybvnq2irzn4ygyvu53oazyorednviid.onion/milahu/machiavelli-der-fuerst-rudolf-zorn-2016
+- http://it7otdanqu7ktntxzm427cba6i53w6wlanlh23v5i3siqmos47pzhvyd.onion/milahu/machiavelli-der-fuerst-rudolf-zorn-2016
+- http://gdatura24gtdy23lxd7ht3xzx6mi7mdlkabpvuefhrjn4t5jduviw5ad.onion/milahu/machiavelli-der-fuerst-rudolf-zorn-2016
 
 <!-- </mirrors-list> -->
 
